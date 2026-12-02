@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend (Phase 4)
+node_modules/
+dist/
+.vite/
+
+# Salesforce (Phase 6)
+.sf/
+.sfdx/
+
+# Personal study & interview prep notes (local only)
+notes/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
